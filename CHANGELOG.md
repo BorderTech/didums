@@ -5,6 +5,7 @@
 * Updated the following dependencies:
   * com.github.bordertech.common:qa-parent from 1.0.19 to 1.0.26
   * com.github.bordertech.config:config from 1.0.8 to 1.0.11
+  * org.javassist:javassist from 3.22.0-CR2 to 3.33.0-GA
 * Updated github actions as latest qa-parent generates json SBOM automatically.
 
 ## 1.0.5
