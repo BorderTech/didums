@@ -3,8 +3,9 @@
 ## Release in-progress
 
 * Updated the following dependencies:
-  * com.github.bordertech.common:qa-parent from 1.0.19 to 1.0.24
-  * com.github.bordertech.config:config from 1.0.8 to 1.0.9
+  * com.github.bordertech.common:qa-parent from 1.0.19 to 1.0.26
+  * com.github.bordertech.config:config from 1.0.8 to 1.0.11
+* Updated github actions as latest qa-parent generates json SBOM automatically.
 
 ## 1.0.5
 
