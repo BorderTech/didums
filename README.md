@@ -6,7 +6,6 @@
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=bordertech-didums&metric=alert_status)](https://sonarcloud.io/dashboard?id=bordertech-didums)
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=bordertech-didums&metric=reliability_rating)](https://sonarcloud.io/dashboard?id=bordertech-didums)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=bordertech-didums&metric=coverage)](https://sonarcloud.io/dashboard?id=bordertech-didums)
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/60fbedbceee84805a244d89182a41310)](https://www.codacy.com/app/BorderTech/didums?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=BorderTech/didums&amp;utm_campaign=Badge_Grade)
 [![Javadocs](https://www.javadoc.io/badge/com.github.bordertech.didums/didums-core.svg)](https://www.javadoc.io/doc/com.github.bordertech.didums/didums-core)
 [![Maven Central](https://img.shields.io/maven-central/v/com.github.bordertech.didums/didums-core.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22com.github.bordertech.didums%22%20AND%20a:%22didums-core%22)
 
@@ -39,7 +38,7 @@ Add `didums-core` dependency:
   <dependency>
     <groupId>com.github.bordertech.didums</groupId>
     <artifactId>didums-core</artifactId>
-    <version>1.0.5</version>
+    <version>1.0.6</version>
   </dependency>
   ....
 </project>
@@ -101,7 +100,7 @@ Add a `DI Provider` dependency:
   <dependency>
     <groupId>com.github.bordertech.didums</groupId>
     <artifactId>didums-hk2</artifactId>
-    <version>1.0.4</version>
+    <version>1.0.6</version>
   </dependency>
   ....
 </project>
@@ -157,7 +156,7 @@ Or add a predefined `DI Provider` dependency:
   <dependency>
     <groupId>com.github.bordertech.didums</groupId>
     <artifactId>didums-hk2</artifactId>
-    <version>1.0.4</version>
+    <version>1.0.6</version>
   </dependency>
   ....
 </project>
